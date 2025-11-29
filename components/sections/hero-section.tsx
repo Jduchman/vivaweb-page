@@ -144,7 +144,7 @@ export function HeroSection() {
                   transition={{ type: "spring", stiffness: 400 }}
                 >
                   <MagneticButton className="neumorphic-button">
-                    <Link href="#features" className="px-6 py-2.5 block">
+                    <Link href="#services" className="px-6 py-2.5 block">
                       Ver Servicios
                     </Link>
                   </MagneticButton>
