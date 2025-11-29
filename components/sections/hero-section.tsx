@@ -208,7 +208,7 @@ export function HeroSection() {
                       className="h-32 rounded-xl bg-gray-800/20 border border-gray-800/30 flex items-center justify-center glassmorphic-inner-card"
                       whileHover={{ 
                         scale: 1.03, 
-                        boxShadow: "0 0 15px rgba(75, 85, 99, 0.3)",
+                        boxShadow: "0 0 15px rgba(31, 104, 206, 0.3)",
                         rotate: 2 
                       }}
                     >
