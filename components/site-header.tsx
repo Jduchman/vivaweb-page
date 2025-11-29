@@ -14,11 +14,20 @@ import { useScrollPosition } from "@/hooks/use-scroll-position"
 
 const navItems = [
   { name: "Inicio", href: "#home" },
+<<<<<<< HEAD
   { name: "Nosotros", href: "#about" },
   { name: "Servicios", href: "#services" },
   { name: "Portafolio", href: "#portfolio" },
   { name: "Por qué elegirnos", href: "#why-us" },
   { name: "Contacto", href: "#contact" },
+=======
+  { name: "Servicios", href: "#features" },
+  { name: "Soluciones", href: "#components" },
+  { name: "Testimonios", href: "#testimonials" },
+  { name: "Precios", href: "#pricing" },
+  { name: "Blog", href: "#blog" },
+  { name: "FAQ", href: "#faq" },
+>>>>>>> 6ec67fee67b78167ad4b42c7c6ce03bd4c750f93
 ]
 
 export function SiteHeader() {
@@ -62,7 +71,11 @@ export function SiteHeader() {
               }}
             >
               {item.name}
+<<<<<<< HEAD
               <span className="absolute inset-x-0 bottom-0 h-0.5 bg-primary scale-x-0 group-hover:scale-x-100 transition-transform origin-left duration-300"></span>
+=======
+              <span className="absolute inset-x-0 bottom-0 h-0.5 bg-primary scale-x-0 group-hover:scale-x-100 transition-transform origin-left duration-200"></span>
+>>>>>>> 6ec67fee67b78167ad4b42c7c6ce03bd4c750f93
             </Link>
           ))}
         </nav>
@@ -72,7 +85,25 @@ export function SiteHeader() {
 
           {/* Desktop CTA Buttons - Hidden on mobile */}
           <div className="hidden md:flex items-center space-x-2">
+<<<<<<< HEAD
  
+=======
+            <Button variant="ghost" size="sm" className="neumorphic-button" asChild>
+              <Link href="#login">Iniciar Sesión</Link>
+            </Button>
+            <Button size="sm" className="neumorphic-button-primary" asChild>
+              <Link href="#register">
+                Comenzar
+                <motion.div
+                  className="ml-1"
+                  animate={{ x: [0, 3, 0] }}
+                  transition={{ repeat: Number.POSITIVE_INFINITY, repeatDelay: 3, duration: 0.8 }}
+                >
+                  →
+                </motion.div>
+              </Link>
+            </Button>
+>>>>>>> 6ec67fee67b78167ad4b42c7c6ce03bd4c750f93
           </div>
 
           {/* Mobile Menu Button - Only visible on mobile */}
@@ -141,6 +172,7 @@ export function SiteHeader() {
               <div className="mt-auto p-4 border-t border-border">
                 <div className="grid grid-cols-2 gap-3">
                   <Button variant="outline" className="w-full bg-transparent" asChild>
+<<<<<<< HEAD
                     <Link href="#portfolio" onClick={closeMobileMenu}>
                       Portafolio
                     </Link>
@@ -148,6 +180,15 @@ export function SiteHeader() {
                   <Button className="w-full bg-primary hover:bg-primary/90 text-primary-foreground" asChild>
                     <Link href="#contact" onClick={closeMobileMenu}>
                       Contactar
+=======
+                    <Link href="#login" onClick={closeMobileMenu}>
+                      Iniciar Sesión
+                    </Link>
+                  </Button>
+                  <Button className="w-full neumorphic-button-primary" asChild>
+                    <Link href="#register" onClick={closeMobileMenu}>
+                      Comenzar
+>>>>>>> 6ec67fee67b78167ad4b42c7c6ce03bd4c750f93
                     </Link>
                   </Button>
                 </div>

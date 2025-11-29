@@ -34,14 +34,22 @@ const itemVariants = {
 export function HeroSection() {
   return (
     <section id="home" className="relative w-full py-12 md:py-24 lg:py-32 xl:py-48 overflow-hidden">
+<<<<<<< HEAD
       <AnimatedBackground variant="gradient" color="rgba(59, 130, 246, 0.08)" secondaryColor="rgba(6, 182, 212, 0.08)" />
+=======
+      <AnimatedBackground variant="gradient" color="rgba(220, 38, 38, 0.08)" secondaryColor="rgba(75, 85, 99, 0.08)" />
+>>>>>>> 6ec67fee67b78167ad4b42c7c6ce03bd4c750f93
 
       {/* Floating particles */}
       <div className="absolute inset-0 overflow-hidden pointer-events-none">
         {[...Array(5)].map((_, i) => (
           <motion.div
             key={i}
+<<<<<<< HEAD
             className="absolute w-2 h-2 bg-primary/20 rounded-full"
+=======
+            className="absolute w-2 h-2 bg-red-500/20 rounded-full"
+>>>>>>> 6ec67fee67b78167ad4b42c7c6ce03bd4c750f93
             style={{
               left: `${20 + i * 15}%`,
               top: `${30 + i * 10}%`,
@@ -121,11 +129,19 @@ export function HeroSection() {
                   <GradientButton
                     glowAmount={5}
                     className="px-6 py-2.5 text-base"
+<<<<<<< HEAD
                     gradientFrom="from-blue-500"
                     gradientTo="to-cyan-500"
                     asChild
                   >
                     <Link href="#contact" className="flex items-center">
+=======
+                    gradientFrom="from-red-500"
+                    gradientTo="to-red-700"
+                    asChild
+                  >
+                    <Link href="#pricing" className="flex items-center">
+>>>>>>> 6ec67fee67b78167ad4b42c7c6ce03bd4c750f93
                       Solicitar Cotización
                       <motion.span
                         className="ml-2 inline-block"
@@ -144,7 +160,11 @@ export function HeroSection() {
                   transition={{ type: "spring", stiffness: 400 }}
                 >
                   <MagneticButton className="neumorphic-button">
+<<<<<<< HEAD
                     <Link href="#services" className="px-6 py-2.5 block">
+=======
+                    <Link href="#features" className="px-6 py-2.5 block">
+>>>>>>> 6ec67fee67b78167ad4b42c7c6ce03bd4c750f93
                       Ver Servicios
                     </Link>
                   </MagneticButton>
@@ -184,18 +204,31 @@ export function HeroSection() {
                 repeat: Infinity,
               }}
             >
+<<<<<<< HEAD
               <SpotlightCard className="relative h-[450px] w-full overflow-hidden rounded-xl border glassmorphic-card p-1 border-primary/30">
                 <div className="absolute inset-0 bg-gradient-to-br from-blue-900/20 via-transparent to-cyan-900/20 z-10"></div>
                 <div className="relative z-20 h-full w-full rounded-xl bg-gradient-to-br from-blue-950/50 to-gray-950/50 p-6 flex items-center justify-center">
+=======
+              <SpotlightCard className="relative h-[450px] w-full overflow-hidden rounded-xl border glassmorphic-card p-1 border-glow-red">
+                <div className="absolute inset-0 bg-gradient-to-br from-red-900/20 via-transparent to-gray-900/20 z-10"></div>
+                <div className="relative z-20 h-full w-full rounded-xl bg-gradient-to-br from-red-950/50 to-gray-950/50 p-6 flex items-center justify-center">
+>>>>>>> 6ec67fee67b78167ad4b42c7c6ce03bd4c750f93
                   <div className="grid grid-cols-2 gap-6 w-full max-w-md">
                     <motion.div
                       initial={{ opacity: 0, y: 20 }}
                       animate={{ opacity: 1, y: 0 }}
                       transition={{ duration: 0.5, delay: 0.6 }}
+<<<<<<< HEAD
                       className="col-span-2 h-24 rounded-xl bg-primary/20 border border-primary/30 flex items-center justify-center glassmorphic-inner-card"
                       whileHover={{ 
                         scale: 1.03, 
                         boxShadow: "0 0 15px rgba(59, 130, 246, 0.3)",
+=======
+                      className="col-span-2 h-24 rounded-xl bg-red-800/20 border border-red-800/30 flex items-center justify-center glassmorphic-inner-card"
+                      whileHover={{ 
+                        scale: 1.03, 
+                        boxShadow: "0 0 15px rgba(220, 38, 38, 0.3)",
+>>>>>>> 6ec67fee67b78167ad4b42c7c6ce03bd4c750f93
                         y: -5 
                       }}
                     >
@@ -218,6 +251,7 @@ export function HeroSection() {
                       initial={{ opacity: 0, y: 20 }}
                       animate={{ opacity: 1, y: 0 }}
                       transition={{ duration: 0.5, delay: 1.0 }}
+<<<<<<< HEAD
                       className="h-32 rounded-xl bg-primary/20 border border-primary/30 flex items-center justify-center glassmorphic-inner-card"
                       whileHover={{ 
                         scale: 1.03, 
@@ -226,6 +260,16 @@ export function HeroSection() {
                       }}
                     >
                       <span className="font-heading text-white tracking-tight">Cloud & DevOps</span>
+=======
+                      className="h-32 rounded-xl bg-red-900/20 border border-red-900/30 flex items-center justify-center glassmorphic-inner-card"
+                      whileHover={{ 
+                        scale: 1.03, 
+                        boxShadow: "0 0 15px rgba(220, 38, 38, 0.3)",
+                        rotate: -2 
+                      }}
+                    >
+                      <span className="font-heading text-white tracking-tight">Next.js</span>
+>>>>>>> 6ec67fee67b78167ad4b42c7c6ce03bd4c750f93
                     </motion.div>
                   </div>
                 </div>

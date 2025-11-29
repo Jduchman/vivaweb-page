@@ -7,7 +7,10 @@ import { ThemeProvider } from "@/components/theme-provider"
 import { SiteHeader } from "@/components/site-header"
 import { SiteFooter } from "@/components/site-footer"
 import { PageTransition } from "@/components/page-transition"
+<<<<<<< HEAD
 import { Toaster } from "sonner"
+=======
+>>>>>>> 6ec67fee67b78167ad4b42c7c6ce03bd4c750f93
 
 import "@/app/globals.css"
 import { Suspense } from "react"
@@ -26,6 +29,7 @@ const fontHeading = Montserrat({
 })
 
 export const metadata: Metadata = {
+<<<<<<< HEAD
   title: "vivawebperú | Desarrollo de Software, Servicios en la Nube y Consultoría Tecnológica",
   description:
     "Consultoría especializada en desarrollo de software, servicios en la nube, consultorías tecnológicas, gestión de datos y automatización. Transformamos tu negocio con soluciones tecnológicas innovadoras en Ayacucho, Perú.",
@@ -82,6 +86,20 @@ export const metadata: Metadata = {
       "max-snippet": -1,
     },
   },
+=======
+  title: "vivawebperú | Consultoría en Desarrollo de Software",
+  description:
+    "Consultoría especializada en desarrollo de software en Ayacucho, Perú. Creamos soluciones tecnológicas innovadoras para tu negocio.",
+  keywords: [
+    "desarrollo de software",
+    "consultoría tecnológica",
+    "Ayacucho",
+    "Perú",
+    "aplicaciones web",
+    "sistemas personalizados",
+  ],
+    generator: 'v0.app'
+>>>>>>> 6ec67fee67b78167ad4b42c7c6ce03bd4c750f93
 }
 
 export default function RootLayout({
@@ -108,7 +126,10 @@ export default function RootLayout({
             </Suspense>
             <SiteFooter />
           </div>
+<<<<<<< HEAD
           <Toaster position="top-right" richColors />
+=======
+>>>>>>> 6ec67fee67b78167ad4b42c7c6ce03bd4c750f93
         </ThemeProvider>
       </body>
     </html>
